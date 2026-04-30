@@ -1,0 +1,1 @@
+Se realizo un repositorio, agregando dos archivos a la rama maestro los cuales correspondía a las estructuras condicionales y repetitiva, así mismo creamos una rama llamado respaldo donde subimos un archivo que subimos en la rama maestro y un archivo diferente.
